@@ -1,5 +1,7 @@
 # training-impact-tool-go
 
+[![ci](https://github.com/andrew-myers-collab/training-impact-tool-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/training-impact-tool-go/actions/workflows/ci.yml)
+
 When a controlled document changes revision, someone must find which roles and people have to retrain, and who is still untrained. This tool reads a role-to-document matrix, a people list, training records, and a document register. It lists the affected roles and people for a planned change, and the open training gaps. It lists who may need training. A person decides the actual training need.
 
 This is a Go port of the Python tool `training-impact-tool`. It has the same commands, options, rule IDs, output, and exit codes, and gives the same results on the same synthetic data. Go standard library only.
