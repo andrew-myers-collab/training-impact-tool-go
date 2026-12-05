@@ -1,0 +1,32 @@
+## Check
+
+| File | Row | ID | Severity | Message |
+|---|---|---|---|---|
+| register.csv | 5 | TRN002 | WARN | DOC-C is effective but no role must train |
+| register.csv | 7 | TRN007 | ERROR | bad status: retired |
+| register.csv | 8 | TRN007 | ERROR | empty required field: title |
+| register.csv | 8 | TRN007 | ERROR | empty required field: effective_date |
+| register.csv | 9 | TRN007 | ERROR | bad date in effective_date: 2026-02-30 |
+| matrix.csv | 6 | TRN007 | ERROR | bad retrain_on: Major |
+| matrix.csv | 7 | TRN007 | ERROR | empty required field: role |
+| matrix.csv | 8 | TRN020 | WARN | role Ghost has no person |
+| matrix.csv | 12 | TRN001 | ERROR | DOC-Z is not in the register |
+| people.csv | 2 | TRN010 | ERROR | DEMO-P101 STALE on DOC-A (needs rev Z, has rev Y); days late 50 |
+| people.csv | 2 | TRN010 | ERROR | DEMO-P101 STALE on DOC-B (needs rev 10, has rev 9); days late 28 |
+| people.csv | 3 | TRN010 | ERROR | DEMO-P102 NEVER on DOC-B (needs rev 10); days late 28 |
+| people.csv | 4 | TRN021 | WARN | DEMO-P103 has no roles |
+| people.csv | 5 | TRN009 | ERROR | duplicate person_id DEMO-P101 |
+| people.csv | 6 | TRN007 | ERROR | empty required field: name |
+| people.csv | 8 | TRN003 | ERROR | DEMO-P105 has role Clerk, which no matrix row uses |
+| records.csv | 4 | TRN012 | INFO | DEMO-P102 trained 2026-01-05 before DOC-A rev Z was effective 2026-01-10 |
+| records.csv | 5 | TRN005 | ERROR | revision AA is later than register revision Z |
+| records.csv | 7 | TRN006 | ERROR | cannot compare revision B with register revision 10 |
+| records.csv | 9 | TRN009 | ERROR | duplicate record DEMO-P101 DOC-B rev 9 |
+| records.csv | 10 | TRN004 | ERROR | unknown document DOC-Q |
+| records.csv | 11 | TRN004 | ERROR | unknown person DEMO-P200 |
+| records.csv | 11 | TRN004 | ERROR | unknown document DOC-Q |
+| records.csv | 12 | TRN007 | ERROR | empty required field: revision |
+| records.csv | 13 | TRN007 | ERROR | empty required field: trained_date |
+| records.csv | 14 | TRN006 | ERROR | cannot compare revision b with register revision Z |
+
+22 error(s), 3 warning(s), 1 info

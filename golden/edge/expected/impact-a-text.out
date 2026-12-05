@@ -1,0 +1,7 @@
+Change DOC-A -> AA (major), effective 2026-03-01, train by 2026-03-31
+Affected roles: Packer (3), Lead (1), Ghost (0)
+MUST_RETRAIN 2 of 3 people
+  DEMO-P101  Packer, Lead  last trained rev Y 2025-12-01
+  DEMO-P102  Packer        last trained rev Z 2026-01-05
+ALREADY_TRAINED 1
+matrix.csv:8: TRN020 WARN role Ghost has no person

@@ -1,0 +1,14 @@
+## Change DOC-B -> 10 (minor), effective 2026-04-01, train by 2026-05-01
+
+Affected roles: Packer (3)
+
+**MUST_RETRAIN 3 of 3 people**
+
+| Person | Name | Roles | Last training |
+|---|---|---|---|
+| DEMO-P101 | Ana Démo | Packer | last trained rev 9 2026-01-15 |
+| DEMO-P102 | Bo Demo | Packer | last trained rev B 2026-02-02 |
+| DEMO-P106 | Eli Demo | Packer | last trained rev 010 2026-02-03 |
+
+ALREADY_TRAINED 0
+

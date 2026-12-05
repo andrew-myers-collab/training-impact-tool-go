@@ -1,0 +1,21 @@
+person_id,name,roles
+DEMO-P001,Alex Demo,Packer;Operator
+DEMO-P002,Blake Demo,Packer
+DEMO-P003,Casey Demo,Packer
+DEMO-P004,Drew Demo,Packer
+DEMO-P005,Emery Demo,Packer
+DEMO-P006,Finley Demo,Packer
+DEMO-P007,Gray Demo,Inspector
+DEMO-P008,Harper Demo,Inspector
+DEMO-P009,Indigo Demo,Inspector
+DEMO-P010,Jules Demo,Operator
+DEMO-P011,Kai Demo,Operator
+DEMO-P012,Lane Demo,Operator
+DEMO-P013,Morgan Demo,Operator
+DEMO-P014,Nico Demo,Operator
+DEMO-P015,Oakley Demo,Supervisor
+DEMO-P016,Parker Demo,Supervisor
+DEMO-P017,Quinn Demo,Supervisor
+DEMO-P018,Reese Demo,Trainee
+DEMO-P019,Sage Demo,Operator
+DEMO-P020,Tatum Demo,

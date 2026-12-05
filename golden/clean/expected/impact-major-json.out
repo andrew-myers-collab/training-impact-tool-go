@@ -1,0 +1,59 @@
+{
+  "change": {
+    "doc_id": "SOP-1",
+    "new_rev": "C",
+    "change_type": "major",
+    "effective": "2026-04-01",
+    "train_by": "2026-05-01"
+  },
+  "roles": [
+    {
+      "role": "Packer",
+      "people": 2
+    },
+    {
+      "role": "Inspector",
+      "people": 2
+    }
+  ],
+  "must_retrain": [
+    {
+      "person_id": "DEMO-P001",
+      "name": "Alex Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "B",
+      "last_trained": "2026-01-05"
+    },
+    {
+      "person_id": "DEMO-P002",
+      "name": "Blake Demo",
+      "roles": [
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "B",
+      "last_trained": "2026-01-06"
+    },
+    {
+      "person_id": "DEMO-P003",
+      "name": "Casey Demo",
+      "roles": [
+        "Packer",
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "B",
+      "last_trained": "2026-01-07"
+    }
+  ],
+  "already_trained": [],
+  "counts": {
+    "must_retrain": 3,
+    "already_trained": 0,
+    "affected": 3
+  },
+  "findings": []
+}

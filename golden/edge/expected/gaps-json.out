@@ -1,0 +1,71 @@
+{
+  "today": "2026-03-01",
+  "open": 3,
+  "overdue": 1,
+  "gaps": [
+    {
+      "person_id": "DEMO-P101",
+      "name": "Ana D\u00e9mo",
+      "doc_id": "DOC-A",
+      "roles": [
+        "Packer",
+        "Lead"
+      ],
+      "kind": "STALE",
+      "have_revision": "Y",
+      "need_revision": "Z",
+      "days_late": 20,
+      "row": 2
+    },
+    {
+      "person_id": "DEMO-P101",
+      "name": "Ana D\u00e9mo",
+      "doc_id": "DOC-B",
+      "roles": [
+        "Packer",
+        "Lead"
+      ],
+      "kind": "STALE",
+      "have_revision": "9",
+      "need_revision": "10",
+      "days_late": -2,
+      "row": 2
+    },
+    {
+      "person_id": "DEMO-P102",
+      "name": "Bo Demo",
+      "doc_id": "DOC-B",
+      "roles": [
+        "Packer"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "10",
+      "days_late": -2,
+      "row": 3
+    }
+  ],
+  "findings": [
+    {
+      "file": "people.csv",
+      "row": 2,
+      "id": "TRN010",
+      "severity": "ERROR",
+      "message": "DEMO-P101 STALE on DOC-A (needs rev Z, has rev Y); days late 20"
+    },
+    {
+      "file": "people.csv",
+      "row": 2,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P101 STALE on DOC-B (needs rev 10, has rev 9); days late -2"
+    },
+    {
+      "file": "people.csv",
+      "row": 3,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P102 NEVER on DOC-B (needs rev 10); days late -2"
+    }
+  ]
+}

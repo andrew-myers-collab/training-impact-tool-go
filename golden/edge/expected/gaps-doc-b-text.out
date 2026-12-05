@@ -1,0 +1,3 @@
+Open gaps (today 2026-03-01): 2, of which 0 overdue
+people.csv:2: TRN011 WARN DEMO-P101 STALE on DOC-B (needs rev 10, has rev 9); days late -2
+people.csv:3: TRN011 WARN DEMO-P102 NEVER on DOC-B (needs rev 10); days late -2

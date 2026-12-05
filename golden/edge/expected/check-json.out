@@ -1,0 +1,191 @@
+{
+  "findings": [
+    {
+      "file": "register.csv",
+      "row": 5,
+      "id": "TRN002",
+      "severity": "WARN",
+      "message": "DOC-C is effective but no role must train"
+    },
+    {
+      "file": "register.csv",
+      "row": 7,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "bad status: retired"
+    },
+    {
+      "file": "register.csv",
+      "row": 8,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "empty required field: title"
+    },
+    {
+      "file": "register.csv",
+      "row": 8,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "empty required field: effective_date"
+    },
+    {
+      "file": "register.csv",
+      "row": 9,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "bad date in effective_date: 2026-02-30"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 6,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "bad retrain_on: Major"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 7,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "empty required field: role"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 8,
+      "id": "TRN020",
+      "severity": "WARN",
+      "message": "role Ghost has no person"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 12,
+      "id": "TRN001",
+      "severity": "ERROR",
+      "message": "DOC-Z is not in the register"
+    },
+    {
+      "file": "people.csv",
+      "row": 2,
+      "id": "TRN010",
+      "severity": "ERROR",
+      "message": "DEMO-P101 STALE on DOC-A (needs rev Z, has rev Y); days late 20"
+    },
+    {
+      "file": "people.csv",
+      "row": 2,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P101 STALE on DOC-B (needs rev 10, has rev 9); days late -2"
+    },
+    {
+      "file": "people.csv",
+      "row": 3,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P102 NEVER on DOC-B (needs rev 10); days late -2"
+    },
+    {
+      "file": "people.csv",
+      "row": 4,
+      "id": "TRN021",
+      "severity": "WARN",
+      "message": "DEMO-P103 has no roles"
+    },
+    {
+      "file": "people.csv",
+      "row": 5,
+      "id": "TRN009",
+      "severity": "ERROR",
+      "message": "duplicate person_id DEMO-P101"
+    },
+    {
+      "file": "people.csv",
+      "row": 6,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "empty required field: name"
+    },
+    {
+      "file": "people.csv",
+      "row": 8,
+      "id": "TRN003",
+      "severity": "ERROR",
+      "message": "DEMO-P105 has role Clerk, which no matrix row uses"
+    },
+    {
+      "file": "records.csv",
+      "row": 4,
+      "id": "TRN012",
+      "severity": "INFO",
+      "message": "DEMO-P102 trained 2026-01-05 before DOC-A rev Z was effective 2026-01-10"
+    },
+    {
+      "file": "records.csv",
+      "row": 5,
+      "id": "TRN005",
+      "severity": "ERROR",
+      "message": "revision AA is later than register revision Z"
+    },
+    {
+      "file": "records.csv",
+      "row": 7,
+      "id": "TRN006",
+      "severity": "ERROR",
+      "message": "cannot compare revision B with register revision 10"
+    },
+    {
+      "file": "records.csv",
+      "row": 9,
+      "id": "TRN009",
+      "severity": "ERROR",
+      "message": "duplicate record DEMO-P101 DOC-B rev 9"
+    },
+    {
+      "file": "records.csv",
+      "row": 10,
+      "id": "TRN004",
+      "severity": "ERROR",
+      "message": "unknown document DOC-Q"
+    },
+    {
+      "file": "records.csv",
+      "row": 11,
+      "id": "TRN004",
+      "severity": "ERROR",
+      "message": "unknown person DEMO-P200"
+    },
+    {
+      "file": "records.csv",
+      "row": 11,
+      "id": "TRN004",
+      "severity": "ERROR",
+      "message": "unknown document DOC-Q"
+    },
+    {
+      "file": "records.csv",
+      "row": 12,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "empty required field: revision"
+    },
+    {
+      "file": "records.csv",
+      "row": 13,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "empty required field: trained_date"
+    },
+    {
+      "file": "records.csv",
+      "row": 14,
+      "id": "TRN006",
+      "severity": "ERROR",
+      "message": "cannot compare revision b with register revision Z"
+    }
+  ],
+  "summary": {
+    "error": 20,
+    "warn": 5,
+    "info": 1
+  }
+}

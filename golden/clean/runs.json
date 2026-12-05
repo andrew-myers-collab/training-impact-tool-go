@@ -1,0 +1,108 @@
+{
+  "runs": [
+    {
+      "name": "check-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "check"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "check-json",
+      "args": [
+        "--format=json",
+        "--today",
+        "2026-03-01",
+        "check"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "gaps-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "gaps"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "gaps-json",
+      "args": [
+        "--format",
+        "json",
+        "gaps",
+        "--today",
+        "2026-03-01"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-major-json",
+      "args": [
+        "--format=json",
+        "impact",
+        "--doc",
+        "SOP-1",
+        "--new-rev",
+        "C",
+        "--change-type",
+        "major",
+        "--effective",
+        "2026-04-01",
+        "--roster-out",
+        "{roster}"
+      ],
+      "exit": 0,
+      "roster": "impact-major-json.roster.csv"
+    },
+    {
+      "name": "impact-major-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "SOP-1",
+        "--new-rev",
+        "C",
+        "--change-type",
+        "major"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-same-rev",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "WI-2",
+        "--new-rev",
+        "3",
+        "--change-type",
+        "minor"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-editorial-md",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=md",
+        "impact",
+        "--doc",
+        "WI-2",
+        "--new-rev",
+        "4",
+        "--change-type",
+        "editorial"
+      ],
+      "exit": 0
+    }
+  ]
+}

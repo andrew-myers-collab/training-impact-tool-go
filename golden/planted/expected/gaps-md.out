@@ -1,0 +1,12 @@
+## Gaps
+
+Open gaps (today 2026-03-01): 6, of which 1 overdue
+
+| Person | Name | Document | Kind | Has | Needs | Days late |
+|---|---|---|---|---|---|---|
+| DEMO-P007 | Gray Demo | SOP-1002 | STALE | A | B | -11 |
+| DEMO-P008 | Harper Demo | SOP-1002 | NEVER | - | B | -11 |
+| DEMO-P016 | Parker Demo | SOP-1002 | NEVER | - | B | -11 |
+| DEMO-P012 | Lane Demo | SOP-1003 | STALE | 1 | 2 | -21 |
+| DEMO-P013 | Morgan Demo | SOP-1003 | NEVER | - | 2 | -21 |
+| DEMO-P005 | Emery Demo | WI-2001 | STALE | A | B | 90 |

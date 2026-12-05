@@ -1,0 +1,29 @@
+## Change SOP-1001 -> D (major), effective 2026-03-01, train by 2026-03-15
+
+Affected roles: Packer (6), Inspector (3), Operator (7), Supervisor (3), Auditor (0)
+
+**MUST_RETRAIN 17 of 18 people**
+
+| Person | Name | Roles | Last training |
+|---|---|---|---|
+| DEMO-P002 | Blake Demo | Packer | last trained rev C 2025-06-10 |
+| DEMO-P003 | Casey Demo | Packer | last trained rev C 2025-06-10 |
+| DEMO-P004 | Drew Demo | Packer | last trained rev C 2025-05-20 |
+| DEMO-P005 | Emery Demo | Packer | last trained rev C 2025-06-10 |
+| DEMO-P006 | Finley Demo | Packer | last trained rev C 2025-06-10 |
+| DEMO-P007 | Gray Demo | Inspector | last trained rev C 2025-06-10 |
+| DEMO-P008 | Harper Demo | Inspector | last trained rev C 2025-06-10 |
+| DEMO-P009 | Indigo Demo | Inspector | last trained rev C 2025-06-10 |
+| DEMO-P010 | Jules Demo | Operator | last trained rev C 2025-06-10 |
+| DEMO-P011 | Kai Demo | Operator | last trained rev C 2025-06-10 |
+| DEMO-P012 | Lane Demo | Operator | last trained rev C 2025-06-10 |
+| DEMO-P013 | Morgan Demo | Operator | last trained rev C 2025-06-10 |
+| DEMO-P014 | Nico Demo | Operator | last trained rev C 2025-06-10 |
+| DEMO-P015 | Oakley Demo | Supervisor | last trained rev C 2025-06-10 |
+| DEMO-P016 | Parker Demo | Supervisor | last trained rev C 2025-06-10 |
+| DEMO-P017 | Quinn Demo | Supervisor | last trained rev C 2025-06-10 |
+| DEMO-P019 | Sage Demo | Operator | last trained rev C 2025-06-10 |
+
+ALREADY_TRAINED 1
+
+- matrix.csv:6: TRN020 WARN role Auditor has no person

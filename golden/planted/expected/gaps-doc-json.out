@@ -1,0 +1,69 @@
+{
+  "today": "2026-03-01",
+  "open": 3,
+  "overdue": 0,
+  "gaps": [
+    {
+      "person_id": "DEMO-P007",
+      "name": "Gray Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Inspector"
+      ],
+      "kind": "STALE",
+      "have_revision": "A",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 8
+    },
+    {
+      "person_id": "DEMO-P008",
+      "name": "Harper Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Inspector"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 9
+    },
+    {
+      "person_id": "DEMO-P016",
+      "name": "Parker Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Supervisor"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 17
+    }
+  ],
+  "findings": [
+    {
+      "file": "people.csv",
+      "row": 8,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P007 STALE on SOP-1002 (needs rev B, has rev A); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 9,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P008 NEVER on SOP-1002 (needs rev B); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 17,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P016 NEVER on SOP-1002 (needs rev B); days late -11"
+    }
+  ]
+}

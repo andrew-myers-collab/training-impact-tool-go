@@ -1,0 +1,119 @@
+{
+  "change": {
+    "doc_id": "SOP-1001",
+    "new_rev": "D",
+    "change_type": "minor",
+    "effective": "2026-03-01",
+    "train_by": "2026-03-31"
+  },
+  "roles": [
+    {
+      "role": "Packer",
+      "people": 6
+    },
+    {
+      "role": "Inspector",
+      "people": 3
+    }
+  ],
+  "must_retrain": [
+    {
+      "person_id": "DEMO-P002",
+      "name": "Blake Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P003",
+      "name": "Casey Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P004",
+      "name": "Drew Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-05-20"
+    },
+    {
+      "person_id": "DEMO-P005",
+      "name": "Emery Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P006",
+      "name": "Finley Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P007",
+      "name": "Gray Demo",
+      "roles": [
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P008",
+      "name": "Harper Demo",
+      "roles": [
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P009",
+      "name": "Indigo Demo",
+      "roles": [
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    }
+  ],
+  "already_trained": [
+    {
+      "person_id": "DEMO-P001",
+      "name": "Alex Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "ALREADY_TRAINED",
+      "last_revision": "D",
+      "last_trained": "2026-02-15"
+    }
+  ],
+  "counts": {
+    "must_retrain": 8,
+    "already_trained": 1,
+    "affected": 9
+  },
+  "findings": []
+}

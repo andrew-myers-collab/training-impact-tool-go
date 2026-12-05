@@ -1,0 +1,4 @@
+person_id,name,roles,status,last_revision,last_trained,train_by
+DEMO-P101,Ana Démo,Packer;Lead,MUST_RETRAIN,Y,2025-12-01,2026-03-31
+DEMO-P102,Bo Demo,Packer,MUST_RETRAIN,Z,2026-01-05,2026-03-31
+DEMO-P106,Eli Demo,Packer,ALREADY_TRAINED,AA,2026-01-20,2026-03-31

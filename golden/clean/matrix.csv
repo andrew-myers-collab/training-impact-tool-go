@@ -1,0 +1,5 @@
+role,doc_id,retrain_on
+Packer,SOP-1,minor
+Inspector,SOP-1,any
+Packer,WI-2,major
+Inspector,WI-2,

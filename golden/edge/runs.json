@@ -1,0 +1,141 @@
+{
+  "runs": [
+    {
+      "name": "check-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "check"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "check-json",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=json",
+        "check"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "check-days0-md",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--train-by-days",
+        "0",
+        "--format=md",
+        "check"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "gaps-json",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=json",
+        "gaps"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "gaps-doc-b-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "gaps",
+        "--doc",
+        "DOC-B"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-a-json",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=json",
+        "impact",
+        "--doc",
+        "DOC-A",
+        "--new-rev",
+        "AA",
+        "--change-type",
+        "major",
+        "--roster-out",
+        "{roster}"
+      ],
+      "exit": 0,
+      "roster": "impact-a-json.roster.csv"
+    },
+    {
+      "name": "impact-a-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "DOC-A",
+        "--new-rev",
+        "AA",
+        "--change-type",
+        "major"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-b-editorial",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "DOC-B",
+        "--new-rev",
+        "010",
+        "--change-type",
+        "editorial"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-b-md",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=md",
+        "impact",
+        "--doc",
+        "DOC-B",
+        "--new-rev",
+        "10",
+        "--change-type",
+        "minor",
+        "--effective",
+        "2026-04-01"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-c-json",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--format=json",
+        "--doc",
+        "DOC-C",
+        "--new-rev",
+        "AB",
+        "--change-type",
+        "major",
+        "--train-by-days",
+        "0"
+      ],
+      "exit": 0
+    }
+  ]
+}

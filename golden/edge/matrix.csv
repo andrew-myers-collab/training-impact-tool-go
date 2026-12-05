@@ -1,0 +1,12 @@
+role,doc_id,retrain_on
+Packer,DOC-A,
+Packer,DOC-A,any
+Lead,DOC-A,any
+Packer,DOC-B,minor
+Lead,DOC-B,Major
+,DOC-B,any
+Ghost,DOC-A,minor
+Packer,DOC-E,any
+Packer,DOC-F,any
+Lead,DOC-G,any
+Packer,DOC-Z,any

@@ -1,0 +1,30 @@
+## Check
+
+| File | Row | ID | Severity | Message |
+|---|---|---|---|---|
+| matrix.csv | 6 | TRN020 | WARN | role Auditor has no person |
+| matrix.csv | 22 | TRN008 | ERROR | SOP-0900 is obsolete |
+| matrix.csv | 23 | TRN008 | ERROR | SOP-0900 is obsolete |
+| matrix.csv | 24 | TRN008 | ERROR | SOP-0900 is obsolete |
+| matrix.csv | 25 | TRN008 | ERROR | SOP-0900 is obsolete |
+| matrix.csv | 26 | TRN008 | ERROR | SOP-0900 is obsolete |
+| matrix.csv | 27 | TRN001 | ERROR | SOP-9999 is not in the register |
+| matrix.csv | 28 | TRN001 | ERROR | SOP-9999 is not in the register |
+| matrix.csv | 29 | TRN001 | ERROR | SOP-9999 is not in the register |
+| matrix.csv | 30 | TRN001 | ERROR | SOP-9999 is not in the register |
+| matrix.csv | 31 | TRN001 | ERROR | SOP-9999 is not in the register |
+| people.csv | 6 | TRN010 | ERROR | DEMO-P005 STALE on WI-2001 (needs rev B, has rev A); days late 90 |
+| people.csv | 8 | TRN011 | WARN | DEMO-P007 STALE on SOP-1002 (needs rev B, has rev A); days late -11 |
+| people.csv | 9 | TRN011 | WARN | DEMO-P008 NEVER on SOP-1002 (needs rev B); days late -11 |
+| people.csv | 13 | TRN011 | WARN | DEMO-P012 STALE on SOP-1003 (needs rev 2, has rev 1); days late -21 |
+| people.csv | 14 | TRN011 | WARN | DEMO-P013 NEVER on SOP-1003 (needs rev 2); days late -21 |
+| people.csv | 17 | TRN011 | WARN | DEMO-P016 NEVER on SOP-1002 (needs rev B); days late -11 |
+| people.csv | 19 | TRN003 | ERROR | DEMO-P018 has role Trainee, which no matrix row uses |
+| people.csv | 21 | TRN021 | WARN | DEMO-P020 has no roles |
+| records.csv | 2 | TRN005 | ERROR | revision D is later than register revision C |
+| records.csv | 5 | TRN012 | INFO | DEMO-P004 trained 2025-05-20 before SOP-1001 rev C was effective 2025-06-01 |
+| records.csv | 46 | TRN007 | ERROR | bad date in trained_date: 2026-13-45 |
+| records.csv | 51 | TRN009 | ERROR | duplicate record DEMO-P006 SOP-1001 rev C |
+| records.csv | 52 | TRN004 | ERROR | unknown person DEMO-P099 |
+
+16 error(s), 7 warning(s), 1 info

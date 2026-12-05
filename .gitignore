@@ -1,0 +1,14 @@
+# Build output
+/trainimpact
+/trainimpact.exe
+*.exe
+*.test
+*.wasm
+
+# Run output
+roster*.csv
+demo-output.txt
+
+# Editors
+.idea/
+.vscode/

@@ -1,0 +1,58 @@
+{
+  "expected_ids": [
+    "TRN001",
+    "TRN003",
+    "TRN004",
+    "TRN005",
+    "TRN007",
+    "TRN008",
+    "TRN009",
+    "TRN010",
+    "TRN011",
+    "TRN012",
+    "TRN020",
+    "TRN021"
+  ],
+  "expected_counts": {
+    "TRN001": 5,
+    "TRN003": 1,
+    "TRN004": 1,
+    "TRN005": 1,
+    "TRN007": 1,
+    "TRN008": 5,
+    "TRN009": 1,
+    "TRN010": 1,
+    "TRN011": 5,
+    "TRN012": 1,
+    "TRN020": 1,
+    "TRN021": 1
+  },
+  "planned_change": {
+    "doc_id": "SOP-1001",
+    "new_rev": "D",
+    "change_type": "minor",
+    "today": "2026-03-01"
+  },
+  "expected_demo": {
+    "affected_roles": {
+      "Packer": 6,
+      "Inspector": 3
+    },
+    "must_retrain": 8,
+    "affected_people": 9,
+    "open_gaps": 6,
+    "overdue": 1
+  },
+  "never": [
+    "DEMO-P008 SOP-1002",
+    "DEMO-P013 SOP-1003",
+    "DEMO-P016 SOP-1002"
+  ],
+  "stale": [
+    "DEMO-P007 SOP-1002",
+    "DEMO-P012 SOP-1003"
+  ],
+  "overdue": [
+    "DEMO-P005 WI-2001"
+  ]
+}

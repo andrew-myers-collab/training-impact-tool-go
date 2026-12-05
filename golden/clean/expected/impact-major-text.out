@@ -1,0 +1,7 @@
+Change SOP-1 -> C (major), effective 2026-03-01, train by 2026-03-31
+Affected roles: Packer (2), Inspector (2)
+MUST_RETRAIN 3 of 3 people
+  DEMO-P001  Packer        last trained rev B 2026-01-05
+  DEMO-P002  Inspector     last trained rev B 2026-01-06
+  DEMO-P003  Packer, Inspector  last trained rev B 2026-01-07
+ALREADY_TRAINED 0

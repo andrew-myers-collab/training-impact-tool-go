@@ -1,0 +1,10 @@
+﻿doc_id,title,revision,status,effective_date
+DOC-A,"Demo ""Quoted"", Title",Z,effective,2026-01-10
+DOC-B,"Demo
+Multiline Title",10,effective,2026-02-01
+DOC-C,Demo Unused,AA,effective,2026-02-05
+DOC-B,Demo Duplicate Row,11,effective,2026-02-01
+DOC-D,Demo Bad Status,A,retired,2026-01-01
+DOC-E,,B,effective,
+DOC-F,Demo Bad Date,C,effective,2026-02-30
+DOC-G,Demo Draft,A,draft,

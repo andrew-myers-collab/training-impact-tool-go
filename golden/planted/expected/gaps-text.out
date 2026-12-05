@@ -1,0 +1,7 @@
+Open gaps (today 2026-03-01): 6, of which 1 overdue
+people.csv:8: TRN011 WARN DEMO-P007 STALE on SOP-1002 (needs rev B, has rev A); days late -11
+people.csv:9: TRN011 WARN DEMO-P008 NEVER on SOP-1002 (needs rev B); days late -11
+people.csv:17: TRN011 WARN DEMO-P016 NEVER on SOP-1002 (needs rev B); days late -11
+people.csv:13: TRN011 WARN DEMO-P012 STALE on SOP-1003 (needs rev 2, has rev 1); days late -21
+people.csv:14: TRN011 WARN DEMO-P013 NEVER on SOP-1003 (needs rev 2); days late -21
+people.csv:6: TRN010 ERROR DEMO-P005 STALE on WI-2001 (needs rev B, has rev A); days late 90

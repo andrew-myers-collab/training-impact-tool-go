@@ -1,0 +1,12 @@
+Change SOP-1001 -> D (minor), effective 2026-03-01, train by 2026-03-31
+Affected roles: Packer (6), Inspector (3)
+MUST_RETRAIN 8 of 9 people
+  DEMO-P002  Packer        last trained rev C 2025-06-10
+  DEMO-P003  Packer        last trained rev C 2025-06-10
+  DEMO-P004  Packer        last trained rev C 2025-05-20
+  DEMO-P005  Packer        last trained rev C 2025-06-10
+  DEMO-P006  Packer        last trained rev C 2025-06-10
+  DEMO-P007  Inspector     last trained rev C 2025-06-10
+  DEMO-P008  Inspector     last trained rev C 2025-06-10
+  DEMO-P009  Inspector     last trained rev C 2025-06-10
+ALREADY_TRAINED 1

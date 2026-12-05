@@ -1,0 +1,129 @@
+{
+  "today": "2026-03-01",
+  "open": 6,
+  "overdue": 1,
+  "gaps": [
+    {
+      "person_id": "DEMO-P007",
+      "name": "Gray Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Inspector"
+      ],
+      "kind": "STALE",
+      "have_revision": "A",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 8
+    },
+    {
+      "person_id": "DEMO-P008",
+      "name": "Harper Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Inspector"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 9
+    },
+    {
+      "person_id": "DEMO-P016",
+      "name": "Parker Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Supervisor"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 17
+    },
+    {
+      "person_id": "DEMO-P012",
+      "name": "Lane Demo",
+      "doc_id": "SOP-1003",
+      "roles": [
+        "Operator"
+      ],
+      "kind": "STALE",
+      "have_revision": "1",
+      "need_revision": "2",
+      "days_late": -21,
+      "row": 13
+    },
+    {
+      "person_id": "DEMO-P013",
+      "name": "Morgan Demo",
+      "doc_id": "SOP-1003",
+      "roles": [
+        "Operator"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "2",
+      "days_late": -21,
+      "row": 14
+    },
+    {
+      "person_id": "DEMO-P005",
+      "name": "Emery Demo",
+      "doc_id": "WI-2001",
+      "roles": [
+        "Packer"
+      ],
+      "kind": "STALE",
+      "have_revision": "A",
+      "need_revision": "B",
+      "days_late": 90,
+      "row": 6
+    }
+  ],
+  "findings": [
+    {
+      "file": "people.csv",
+      "row": 8,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P007 STALE on SOP-1002 (needs rev B, has rev A); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 9,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P008 NEVER on SOP-1002 (needs rev B); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 17,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P016 NEVER on SOP-1002 (needs rev B); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 13,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P012 STALE on SOP-1003 (needs rev 2, has rev 1); days late -21"
+    },
+    {
+      "file": "people.csv",
+      "row": 14,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P013 NEVER on SOP-1003 (needs rev 2); days late -21"
+    },
+    {
+      "file": "people.csv",
+      "row": 6,
+      "id": "TRN010",
+      "severity": "ERROR",
+      "message": "DEMO-P005 STALE on WI-2001 (needs rev B, has rev A); days late 90"
+    }
+  ]
+}

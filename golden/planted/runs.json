@@ -1,0 +1,265 @@
+{
+  "runs": [
+    {
+      "name": "check-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "check"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "check-json",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=json",
+        "check"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "check-md",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=md",
+        "check"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "impact-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "SOP-1001",
+        "--new-rev",
+        "D",
+        "--change-type",
+        "minor",
+        "--roster-out",
+        "{roster}"
+      ],
+      "exit": 0,
+      "roster": "impact-text.roster.csv"
+    },
+    {
+      "name": "impact-json",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=json",
+        "impact",
+        "--doc",
+        "SOP-1001",
+        "--new-rev",
+        "D",
+        "--change-type",
+        "minor"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "impact-md",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=md",
+        "impact",
+        "--doc",
+        "SOP-1001",
+        "--new-rev",
+        "D",
+        "--change-type",
+        "major",
+        "--train-by-days",
+        "14"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "gaps-text",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "gaps"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "gaps-json",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=json",
+        "gaps"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "gaps-md",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format=md",
+        "gaps"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "gaps-doc-json",
+      "args": [
+        "gaps",
+        "--today=2026-03-01",
+        "--format=json",
+        "--doc",
+        "SOP-1002"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "gaps-early",
+      "args": [
+        "--today",
+        "2025-12-01",
+        "gaps"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "demo-text",
+      "args": [
+        "demo"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "demo-json",
+      "args": [
+        "--format=json",
+        "demo"
+      ],
+      "exit": 1
+    },
+    {
+      "name": "err-change-type",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "SOP-1001",
+        "--new-rev",
+        "D",
+        "--change-type",
+        "huge"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-unknown-doc",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "NOPE",
+        "--new-rev",
+        "D",
+        "--change-type",
+        "minor"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-bad-rev",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--doc",
+        "SOP-1001",
+        "--new-rev",
+        "d1",
+        "--change-type",
+        "minor"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-bad-today",
+      "args": [
+        "--today",
+        "2026-13-01",
+        "check"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-neg-days",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--train-by-days",
+        "-1",
+        "gaps"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-bad-days",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--train-by-days",
+        "ten",
+        "gaps"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-bad-format",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "--format",
+        "xml",
+        "check"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-no-command",
+      "args": [],
+      "exit": 2
+    },
+    {
+      "name": "err-gaps-unknown-doc",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "gaps",
+        "--doc",
+        "NOPE"
+      ],
+      "exit": 2
+    },
+    {
+      "name": "err-missing-doc-option",
+      "args": [
+        "--today",
+        "2026-03-01",
+        "impact",
+        "--new-rev",
+        "D",
+        "--change-type",
+        "minor"
+      ],
+      "exit": 2
+    }
+  ]
+}

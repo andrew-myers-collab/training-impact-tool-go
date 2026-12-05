@@ -1,0 +1,427 @@
+{
+  "findings": [
+    {
+      "file": "matrix.csv",
+      "row": 6,
+      "id": "TRN020",
+      "severity": "WARN",
+      "message": "role Auditor has no person"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 22,
+      "id": "TRN008",
+      "severity": "ERROR",
+      "message": "SOP-0900 is obsolete"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 23,
+      "id": "TRN008",
+      "severity": "ERROR",
+      "message": "SOP-0900 is obsolete"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 24,
+      "id": "TRN008",
+      "severity": "ERROR",
+      "message": "SOP-0900 is obsolete"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 25,
+      "id": "TRN008",
+      "severity": "ERROR",
+      "message": "SOP-0900 is obsolete"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 26,
+      "id": "TRN008",
+      "severity": "ERROR",
+      "message": "SOP-0900 is obsolete"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 27,
+      "id": "TRN001",
+      "severity": "ERROR",
+      "message": "SOP-9999 is not in the register"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 28,
+      "id": "TRN001",
+      "severity": "ERROR",
+      "message": "SOP-9999 is not in the register"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 29,
+      "id": "TRN001",
+      "severity": "ERROR",
+      "message": "SOP-9999 is not in the register"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 30,
+      "id": "TRN001",
+      "severity": "ERROR",
+      "message": "SOP-9999 is not in the register"
+    },
+    {
+      "file": "matrix.csv",
+      "row": 31,
+      "id": "TRN001",
+      "severity": "ERROR",
+      "message": "SOP-9999 is not in the register"
+    },
+    {
+      "file": "people.csv",
+      "row": 6,
+      "id": "TRN010",
+      "severity": "ERROR",
+      "message": "DEMO-P005 STALE on WI-2001 (needs rev B, has rev A); days late 90"
+    },
+    {
+      "file": "people.csv",
+      "row": 8,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P007 STALE on SOP-1002 (needs rev B, has rev A); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 9,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P008 NEVER on SOP-1002 (needs rev B); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 13,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P012 STALE on SOP-1003 (needs rev 2, has rev 1); days late -21"
+    },
+    {
+      "file": "people.csv",
+      "row": 14,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P013 NEVER on SOP-1003 (needs rev 2); days late -21"
+    },
+    {
+      "file": "people.csv",
+      "row": 17,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P016 NEVER on SOP-1002 (needs rev B); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 19,
+      "id": "TRN003",
+      "severity": "ERROR",
+      "message": "DEMO-P018 has role Trainee, which no matrix row uses"
+    },
+    {
+      "file": "people.csv",
+      "row": 21,
+      "id": "TRN021",
+      "severity": "WARN",
+      "message": "DEMO-P020 has no roles"
+    },
+    {
+      "file": "records.csv",
+      "row": 2,
+      "id": "TRN005",
+      "severity": "ERROR",
+      "message": "revision D is later than register revision C"
+    },
+    {
+      "file": "records.csv",
+      "row": 5,
+      "id": "TRN012",
+      "severity": "INFO",
+      "message": "DEMO-P004 trained 2025-05-20 before SOP-1001 rev C was effective 2025-06-01"
+    },
+    {
+      "file": "records.csv",
+      "row": 46,
+      "id": "TRN007",
+      "severity": "ERROR",
+      "message": "bad date in trained_date: 2026-13-45"
+    },
+    {
+      "file": "records.csv",
+      "row": 51,
+      "id": "TRN009",
+      "severity": "ERROR",
+      "message": "duplicate record DEMO-P006 SOP-1001 rev C"
+    },
+    {
+      "file": "records.csv",
+      "row": 52,
+      "id": "TRN004",
+      "severity": "ERROR",
+      "message": "unknown person DEMO-P099"
+    }
+  ],
+  "summary": {
+    "error": 16,
+    "warn": 7,
+    "info": 1
+  }
+}
+
+{
+  "change": {
+    "doc_id": "SOP-1001",
+    "new_rev": "D",
+    "change_type": "minor",
+    "effective": "2026-03-01",
+    "train_by": "2026-03-31"
+  },
+  "roles": [
+    {
+      "role": "Packer",
+      "people": 6
+    },
+    {
+      "role": "Inspector",
+      "people": 3
+    }
+  ],
+  "must_retrain": [
+    {
+      "person_id": "DEMO-P002",
+      "name": "Blake Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P003",
+      "name": "Casey Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P004",
+      "name": "Drew Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-05-20"
+    },
+    {
+      "person_id": "DEMO-P005",
+      "name": "Emery Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P006",
+      "name": "Finley Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P007",
+      "name": "Gray Demo",
+      "roles": [
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P008",
+      "name": "Harper Demo",
+      "roles": [
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    },
+    {
+      "person_id": "DEMO-P009",
+      "name": "Indigo Demo",
+      "roles": [
+        "Inspector"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "C",
+      "last_trained": "2025-06-10"
+    }
+  ],
+  "already_trained": [
+    {
+      "person_id": "DEMO-P001",
+      "name": "Alex Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "ALREADY_TRAINED",
+      "last_revision": "D",
+      "last_trained": "2026-02-15"
+    }
+  ],
+  "counts": {
+    "must_retrain": 8,
+    "already_trained": 1,
+    "affected": 9
+  },
+  "findings": []
+}
+
+{
+  "today": "2026-03-01",
+  "open": 6,
+  "overdue": 1,
+  "gaps": [
+    {
+      "person_id": "DEMO-P007",
+      "name": "Gray Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Inspector"
+      ],
+      "kind": "STALE",
+      "have_revision": "A",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 8
+    },
+    {
+      "person_id": "DEMO-P008",
+      "name": "Harper Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Inspector"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 9
+    },
+    {
+      "person_id": "DEMO-P016",
+      "name": "Parker Demo",
+      "doc_id": "SOP-1002",
+      "roles": [
+        "Supervisor"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "B",
+      "days_late": -11,
+      "row": 17
+    },
+    {
+      "person_id": "DEMO-P012",
+      "name": "Lane Demo",
+      "doc_id": "SOP-1003",
+      "roles": [
+        "Operator"
+      ],
+      "kind": "STALE",
+      "have_revision": "1",
+      "need_revision": "2",
+      "days_late": -21,
+      "row": 13
+    },
+    {
+      "person_id": "DEMO-P013",
+      "name": "Morgan Demo",
+      "doc_id": "SOP-1003",
+      "roles": [
+        "Operator"
+      ],
+      "kind": "NEVER",
+      "have_revision": "",
+      "need_revision": "2",
+      "days_late": -21,
+      "row": 14
+    },
+    {
+      "person_id": "DEMO-P005",
+      "name": "Emery Demo",
+      "doc_id": "WI-2001",
+      "roles": [
+        "Packer"
+      ],
+      "kind": "STALE",
+      "have_revision": "A",
+      "need_revision": "B",
+      "days_late": 90,
+      "row": 6
+    }
+  ],
+  "findings": [
+    {
+      "file": "people.csv",
+      "row": 8,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P007 STALE on SOP-1002 (needs rev B, has rev A); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 9,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P008 NEVER on SOP-1002 (needs rev B); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 17,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P016 NEVER on SOP-1002 (needs rev B); days late -11"
+    },
+    {
+      "file": "people.csv",
+      "row": 13,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P012 STALE on SOP-1003 (needs rev 2, has rev 1); days late -21"
+    },
+    {
+      "file": "people.csv",
+      "row": 14,
+      "id": "TRN011",
+      "severity": "WARN",
+      "message": "DEMO-P013 NEVER on SOP-1003 (needs rev 2); days late -21"
+    },
+    {
+      "file": "people.csv",
+      "row": 6,
+      "id": "TRN010",
+      "severity": "ERROR",
+      "message": "DEMO-P005 STALE on WI-2001 (needs rev B, has rev A); days late 90"
+    }
+  ]
+}

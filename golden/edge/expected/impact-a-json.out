@@ -1,0 +1,72 @@
+{
+  "change": {
+    "doc_id": "DOC-A",
+    "new_rev": "AA",
+    "change_type": "major",
+    "effective": "2026-03-01",
+    "train_by": "2026-03-31"
+  },
+  "roles": [
+    {
+      "role": "Packer",
+      "people": 3
+    },
+    {
+      "role": "Lead",
+      "people": 1
+    },
+    {
+      "role": "Ghost",
+      "people": 0
+    }
+  ],
+  "must_retrain": [
+    {
+      "person_id": "DEMO-P101",
+      "name": "Ana D\u00e9mo",
+      "roles": [
+        "Packer",
+        "Lead"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "Y",
+      "last_trained": "2025-12-01"
+    },
+    {
+      "person_id": "DEMO-P102",
+      "name": "Bo Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "MUST_RETRAIN",
+      "last_revision": "Z",
+      "last_trained": "2026-01-05"
+    }
+  ],
+  "already_trained": [
+    {
+      "person_id": "DEMO-P106",
+      "name": "Eli Demo",
+      "roles": [
+        "Packer"
+      ],
+      "status": "ALREADY_TRAINED",
+      "last_revision": "AA",
+      "last_trained": "2026-01-20"
+    }
+  ],
+  "counts": {
+    "must_retrain": 2,
+    "already_trained": 1,
+    "affected": 3
+  },
+  "findings": [
+    {
+      "file": "matrix.csv",
+      "row": 8,
+      "id": "TRN020",
+      "severity": "WARN",
+      "message": "role Ghost has no person"
+    }
+  ]
+}
